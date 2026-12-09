@@ -676,6 +676,96 @@
       .full-band { padding-inline: 20px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+    /* ---- Process version additions ---- */
+    .team__also { margin: 14px 0 0; color: var(--text); font-size: .9375rem; line-height: 1.6; }
+    .team__also b { color: var(--ink); font-weight: 600; }
+    .mini-title { margin: 64px 0 0; color: var(--ink); font-family: var(--display); font-size: 1.375rem; font-weight: 650; letter-spacing: -.015em; line-height: 1.3; }
+    .week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 22px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .week li { padding: 20px 16px 22px; }
+    .week li:first-child { padding-left: 0; }
+    .week li + li { border-left: 1px solid var(--line); }
+    .week b { display: block; color: var(--accent); font-family: var(--mono); font-size: 12px; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; }
+    .week p { margin: 10px 0 0; color: var(--ink); font-family: var(--display); font-size: 1.0625rem; font-weight: 600; letter-spacing: -.01em; line-height: 1.3; }
+    .week span { display: block; margin-top: 10px; color: var(--muted); font-size: .875rem; line-height: 1.45; }
+    .why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .why__col { padding: 26px 28px 28px; }
+    .why__col + .why__col { border-left: 1px solid var(--line); }
+    .why__label { margin: 0; color: rgba(38, 38, 38, .52); font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; }
+    .why__col--users .why__label { color: var(--accent-ink); }
+    .why ul { margin: 14px 0 0; padding: 0 0 0 18px; color: var(--text); font-size: 1rem; line-height: 1.6; }
+    .why li + li { margin-top: 10px; }
+    .why__foot { margin: 16px 0 0; color: var(--muted); font-size: .875rem; }
+    .goal { margin-top: 48px; padding: 26px 28px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .goal__label { margin: 0; color: var(--accent-ink); font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; }
+    .goal__text { margin: 8px 0 0 !important; color: var(--ink) !important; font-family: var(--display); font-size: 1.3125rem; font-weight: 600; letter-spacing: -.015em; line-height: 1.35; }
+    .goal p:not(.goal__label) { margin: 8px 0 0; color: var(--text); font-size: 1rem; line-height: 1.6; max-width: 44rem; }
+    .steps { margin: 40px 0 0; padding: 0; list-style: none; }
+    .step { padding: 28px 0 32px; border-top: 1px solid var(--line); }
+    .step:last-child { border-bottom: 1px solid var(--line); }
+    .step__num { margin: 0; color: var(--accent); font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+    .step__title { margin: 8px 0 0; color: var(--ink); font-family: var(--display); font-size: 1.3125rem; font-weight: 600; letter-spacing: -.015em; line-height: 1.3; }
+    .step > p:not(.step__num) { max-width: 44rem; margin: 12px 0 0; color: var(--text); font-size: var(--body-size); line-height: 1.65; }
+    .step .carousel { margin-top: 28px; }
+    .groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; max-width: 44rem; margin-top: 20px; }
+    .group { padding: 18px 18px 20px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+    .group b { color: var(--ink); font-family: var(--display); font-size: 1.0625rem; font-weight: 600; }
+    .group p { margin: 6px 0 0; color: var(--text); font-size: .9375rem; line-height: 1.5; }
+    .insights { margin: 40px 0 0; padding: 0; list-style: none; }
+    .insight { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; padding: 28px 0 30px; border-top: 1px solid var(--line); }
+    .insight:last-child { border-bottom: 1px solid var(--line); }
+    .insight__num { margin: 4px 0 0; color: var(--accent); font-family: var(--mono); font-size: 13px; letter-spacing: .06em; }
+    .insight__src { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+    .src { display: inline-block; padding: 3px 9px; border: 1px solid rgba(0, 85, 255, .2); border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+    .src--biz { border-color: #e2d6c2; background: #faf5ec; color: #7a5a1e; }
+    .insight__title { margin: 12px 0 0; color: var(--ink); font-family: var(--display); font-size: 1.3125rem; font-weight: 600; letter-spacing: -.015em; line-height: 1.3; }
+    .insight p:not(.insight__num):not(.insight__src) { max-width: 44rem; margin: 10px 0 0; color: var(--text); font-size: 1rem; line-height: 1.6; }
+    .insight .insight__led { margin-top: 14px !important; color: var(--ink) !important; font-size: .9375rem !important; }
+    .insight__led b { margin-right: 8px; color: rgba(38, 38, 38, .52); font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; }
+    .solution li.why-row p:not(.solution__label) { color: var(--accent-ink); font-weight: 500; }
+    .breakdown-title + .body-p + .group-eyebrow { margin-top: 48px; }
+    .plain-table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+    .plain-table th { padding: 16px 16px 12px 0; border-bottom: 1px solid var(--line); color: rgba(38, 38, 38, .48); font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: .08em; text-align: left; text-transform: uppercase; vertical-align: bottom; }
+    .plain-table td { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); color: var(--text); line-height: 1.5; vertical-align: top; }
+    .plain-table td:first-child { color: var(--ink); font-weight: 500; }
+    .plain-table tr:last-child td { border-bottom: 0; }
+    .mini-title + .table-card { margin-top: 22px; }
+    @media (max-width: 760px) {
+      .week { grid-template-columns: 1fr; }
+      .week li { padding: 16px 0; }
+      .week li + li { border-left: 0; border-top: 1px solid var(--line); }
+      .why { grid-template-columns: 1fr; }
+      .why__col + .why__col { border-left: 0; border-top: 1px solid var(--line); }
+      .groups { grid-template-columns: 1fr; }
+      .insight { grid-template-columns: 1fr; }
+      .plain-table { min-width: 640px; }
+    }
+
+    .cmp-route { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 28px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); counter-reset: cr; }
+    .cmp-route li { position: relative; padding: 18px 16px 20px; counter-increment: cr; }
+    .cmp-route li:first-child { padding-left: 0; }
+    .cmp-route li + li { border-left: 1px solid var(--line); }
+    .cmp-route li::before { content: counter(cr, decimal-leading-zero); display: block; color: var(--accent); font-family: var(--mono); font-size: 12px; letter-spacing: .06em; }
+    .cmp-route b { display: block; margin-top: 8px; color: var(--ink); font-family: var(--display); font-size: 1.0625rem; font-weight: 600; }
+    .cmp-route span { display: block; margin-top: 4px; color: var(--muted); font-size: .875rem; }
+    .cmp-stage { margin-top: 72px; }
+    .cmp-stage__label { margin: 0; color: var(--accent-ink); font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+    .cmp-stage__label span { color: rgba(38, 38, 38, .48); }
+    .shots--cmp { margin-top: 8px; }
+    .cmp-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 28px; align-items: start; }
+    .cmp-card { margin: 0; }
+    .cmp-card__media { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 4 / 3.4; padding: 18px; border: 1px solid rgba(0, 85, 255, .18); border-radius: var(--radius); background: var(--accent-soft); cursor: zoom-in; }
+    .cmp-card__media img { max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 8px; box-shadow: 0 0 0 1px rgba(22, 27, 38, .06), 0 14px 30px -20px rgba(22, 27, 38, .35); }
+    .cmp-card__media:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .cmp-card figcaption { margin-top: 16px; }
+    .cmp-card h4 { display: block; margin: 6px 0 0; color: var(--ink); font-family: var(--display); font-size: 1.125rem; font-weight: 600; letter-spacing: -.01em; }
+    .cmp-card p { margin: 8px 0 0; color: var(--text); font-size: 1rem; line-height: 1.6; }
+    @media (max-width: 760px) {
+      .cmp-route { grid-template-columns: 1fr 1fr; }
+      .cmp-route li:nth-child(3) { padding-left: 0; border-left: 0; }
+      .cmp-route li:nth-child(n+3) { border-top: 1px solid var(--line); }
+      .cmp-pair { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -727,95 +817,125 @@
           <li><a href="#overview" data-nav="overview"><i>01</i><span>Overview</span></a></li>
           <li><a href="#context" data-nav="context"><i>02</i><span>Context</span></a></li>
           <li><a href="#problem" data-nav="problem"><i>03</i><span>Problem</span></a></li>
-          <li><a href="#iterations" data-nav="iterations"><i>04</i><span>Iterations</span></a></li>
-          <li><a href="#final-design" data-nav="final-design"><i>05</i><span>Final Design</span></a>
+          <li><a href="#research" data-nav="research"><i>04</i><span>Research</span></a></li>
+          <li><a href="#insights" data-nav="insights"><i>05</i><span>Insights</span></a></li>
+          <li><a href="#iterations" data-nav="iterations"><i>06</i><span>Options</span></a></li>
+          <li><a href="#final-design" data-nav="final-design"><i>07</i><span>Final Design</span></a>
             <ul class="section-nav__sub" aria-label="Final design parts">
               <li><a href="#fd-path-maker" data-subnav="fd-path-maker">Path-maker</a></li>
               <li><a href="#fd-inside-class" data-subnav="fd-inside-class">Inside Class</a></li>
               <li><a href="#fd-problem-solving" data-subnav="fd-problem-solving">Problem Solving</a></li>
+              <li><a href="#fd-companion" data-subnav="fd-companion">Companion</a></li>
             </ul>
           </li>
-          <li><a href="#impact" data-nav="impact"><i>06</i><span>Impact</span></a></li>
+          <li><a href="#validation" data-nav="validation"><i>08</i><span>Testing</span></a></li>
+          <li><a href="#impact" data-nav="impact"><i>09</i><span>Impact</span></a></li>
         </ul>
       </nav></div>
 
       <article class="case-article">
         <!-- Overview -->
         <section class="chapter overview" id="overview" data-section="overview" aria-labelledby="overviewTitle">
-          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>01</b> / 06 ]</span><span class="band-name">Overview</span></div>
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>01</b> / 09 ]</span><span class="band-name">Overview</span></div>
           <div class="overview__intro">
             <div>
               <h3 class="h3">About Scaler</h3>
-              <p>Scaler is a technology education platform for working professionals, built around structured programs, live classes, mentorship and placement support.</p>
+              <p>Scaler is an online tech education company for working professionals. Its programs run for months, with live classes, mentors and help with getting a job.</p>
             </div>
             <div>
               <h3 class="h3">Overview</h3>
-              <p>Scaler moved its curriculum to an AI-native model. The LMS was built for the previous model and could not represent the new one, so we rebuilt the learner-facing experience around one clear next action per session.</p>
+              <p>Scaler moved its programs to a new AI-led curriculum, called Scaler 3.0. The learning platform (LMS) that learners use every day was built for the old curriculum. We rebuilt it so that every time a learner opens it, they see one clear next thing to do.</p>
             </div>
           </div>
           <div class="overview__details">
             <div>
               <h3 class="h3">My role</h3>
-              <p class="overview__role">I was the Lead Product Designer, working alongside Kishan.
-I owned Path-maker and the problem-solving workspace, covering interaction, flows, states and brand application.</p>
+              <p class="overview__role">I was the Lead Product Designer. I owned two of the three parts: Path-maker (the home page) and Problem Solving (where learners practise coding). I did the research, the design and the prototypes for both.</p>
+              <p class="overview__role" style="margin-top:12px">My manager, Kishan, owned the third part, Inside Class (the class page).</p>
             </div>
             <div>
               <h3 class="h3">Team</h3>
               <div class="team">
-                <div class="team__member"><span class="team__avatar" aria-hidden="true">KV</span><span><b>Kishan Vagale</b> <small>(Principal Product Designer, Inside Class)</small></span></div>
-                <div class="team__member"><span class="team__avatar" aria-hidden="true">PP</span><span><b>Prachi Pandey</b> <small>(Lead Product Designer, Path-maker and Problem Solving)</small></span></div>
+                <div class="team__member"><span class="team__avatar" aria-hidden="true">KV</span><span><b>Kishan Vagale</b> <small>(Principal Product Designer and my manager. Owned Inside Class)</small></span></div>
+                <div class="team__member"><span class="team__avatar" aria-hidden="true">PP</span><span><b>Prachi Pandey</b> <small>(Lead Product Designer. Owned Path-maker and Problem Solving)</small></span></div>
+                <p class="team__also"><b>Also worked with:</b> the program team and instructors, who wrote the pre-read content with Kishan.</p>
               </div>
             </div>
           </div>
           <div class="outcomes">
             <h3 class="h3">Outcomes</h3>
             <div class="outcome-grid">
-              <div class="outcome"><p class="outcome__value">711 a week</p><p class="outcome__label">Learners on the new home on average, 11 weeks running since launch</p></div>
-              <div class="outcome"><p class="outcome__value">59.3%</p><p class="outcome__label">Of the first launch cohort switched the opt-in LMS on</p></div>
-              <div class="outcome"><p class="outcome__value">28.6%</p><p class="outcome__label">Of home visitors reached Core Curriculum classes within seven days</p></div>
+              <div class="outcome"><p class="outcome__value">711 a week</p><p class="outcome__label">Learners used the new home page each week on average, for 11 weeks after launch</p></div>
+              <div class="outcome"><p class="outcome__value">59.3%</p><p class="outcome__label">Of the first group of learners turned on the new LMS, which was optional</p></div>
+              <div class="outcome"><p class="outcome__value">28.6%</p><p class="outcome__label">Of learners who visited the home page went on to a core class within 7 days</p></div>
             </div>
           </div>
         </section>
 
         <!-- Context -->
         <section class="chapter" id="context" data-section="context" aria-labelledby="contextTitle">
-          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>02</b> / 06 ]</span><span class="band-name">Context</span></div>
-          <h2 class="h2" id="contextTitle">Scaler moved to an AI-native curriculum. <br>The LMS was built for the previous one.</h2>
-          <p class="lead-p">The LMS sits at the centre of a learner's week. They use it to find what to study, join live classes, practise, ask for help, and understand where they stand in a program they are paying for.</p>
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>02</b> / 09 ]</span><span class="band-name">Context</span></div>
+          <h2 class="h2" id="contextTitle">Why we redesigned the LMS</h2>
+          <p class="lead-p">The LMS is where a Scaler learner spends their week. They use it to see what to study, join live classes, practise coding, ask for help and check their progress.</p>
 
-          <div class="users">
-            <div class="user">
-              <div class="user__icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="#171310" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="16" width="44" height="28" rx="3" fill="#fff"/><path d="M4 48h56"/><path d="M26 26l-5 5 5 5M38 26l5 5-5 5"/></svg>
-              </div>
-              <p class="user__name">Working professionals</p>
-              <p class="user__desc">Study around a full-time job, in short, irregular sessions.</p>
+          <h3 class="mini-title">A learner's week, and the part of the LMS that handles each step</h3>
+          <ol class="week">
+            <li><b>01 Plan</b><p>See what to do today</p><span>Path-maker, the home page</span></li>
+            <li><b>02 Attend</b><p>Prepare for and join a live class</p><span>Inside Class</span></li>
+            <li><b>03 Practise</b><p>Solve coding problems</p><span>Problem Solving</span></li>
+            <li><b>04 Get help</b><p>Ask when stuck</p><span>Companion (the AI helper) and teaching assistants</span></li>
+            <li><b>05 Revise</b><p>Go back to the recording and notes</p><span>Inside Class</span></li>
+          </ol>
+          <p class="body-p">I owned steps 01, 03 and 04. Kishan owned steps 02 and 05.</p>
+
+          <h3 class="mini-title">Two reasons for the redesign</h3>
+          <div class="why">
+            <div class="why__col">
+              <p class="why__label">What the business asked for</p>
+              <ul>
+                <li>The dashboard was about five years old. Over time, each team added its own section to push its own numbers, so the page had no clear order.</li>
+                <li>Scaler 3.0 made AI part of the program: personal study plans, extra practice that adapts to the learner, and Companion, an AI helper. The old LMS had no place for any of these.</li>
+                <li>Programs cost 3 to 5 lakh rupees, and the website promised an AI-led experience. The product learners paid for had to match that promise.</li>
+              </ul>
             </div>
-            <div class="user">
-              <div class="user__icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="#171310" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8l4.5 11.5L48 24l-11.5 4.5L32 40l-4.5-11.5L16 24l11.5-4.5L32 8Z" fill="#fff"/><path d="M48 38l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z"/><path d="M16 42l1.5 3.5L21 47l-3.5 1.5L16 52l-1.5-3.5L11 47l3.5-1.5L16 42Z"/></svg>
-              </div>
-              <p class="user__name">The Scaler 3.0 curriculum</p>
-              <p class="user__desc">Made personalisation, adaptive enrichment and the Companion part of the program itself.</p>
+            <div class="why__col why__col--users">
+              <p class="why__label">What learners told us</p>
+              <ul>
+                <li>They log in tired, after a full day of work. They wanted today's class and assignment first, ahead of explore pages and performance charts.</li>
+                <li>The coding workspace felt cramped, especially on the Windows laptops many of them use.</li>
+                <li>They wanted some context before a live class, so they did not walk in cold.</li>
+              </ul>
+              <p class="why__foot">From learner sessions. See Research below for who we spoke to and how.</p>
             </div>
           </div>
+          <p class="body-p">I kept these two lists apart on purpose. Some decisions on this page were asked for by the business, and some came from what learners showed us. Each decision says which.</p>
 
-          <div class="problems">
-            <p class="problems__lead">The LMS was built for a fixed curriculum and an unlimited attention span, so it could hold neither.</p>
-            <div class="problem">
-              <p class="problem__name">Sorting before studying</p>
-              <p>The home page carried Calendar, contests, pending actions, practice, promotions and performance data at the same level. A learner with 40 minutes spent the first of them deciding what the page was asking for.</p>
+          <div class="goal">
+            <p class="goal__label">The goal</p>
+            <p class="goal__text">When a learner opens the LMS, they should know within a few seconds what to do next, and be able to do it without leaving the page.</p>
+            <p class="goal__label" style="margin-top:20px">How we judged success</p>
+            <p>Three numbers: how many learners used the new home page each week, how many chose the new LMS over the old one, and how many went from the home page to a class or a problem. We did not agree on a retention measure before launch. That is the first thing I would change.</p>
+          </div>
+        </section>
+
+        <!-- Core problem -->
+        <section class="chapter" id="problem" data-section="problem" aria-labelledby="problemTitle">
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>03</b> / 09 ]</span><span class="band-name">Problem</span></div>
+          <h2 class="h2" id="problemTitle">Every screen showed a status. <br>None showed a next step.</h2>
+          <p class="body-p">Scores, ranks, locks and percentages told learners where they stood. Nothing told them what to do about it, so every session started with the learner working that out for themselves.</p>
+          <aside class="statement" aria-label="Core problem statement">
+            <div class="statement__avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3Z"/></svg>
             </div>
-            <figure class="bordered-figure">
+            <div class="statement__bubble">
+              <p class="eyebrow">Core problem statement</p>
+              <p class="statement__text">"Give learners one place that reads the curriculum for them, so every session starts with one clear next step."</p>
+            </div>
+          </aside>
+          <figure class="bordered-figure" style="margin-top:48px">
               <img src="assets/scaler-ai-lms-old-home-overview.webp" width="2400" height="1307" loading="lazy" alt="The old LMS home: eight modules at one visual level, with nothing naming the next action">
-            </figure>
-            <div class="problem">
-              <p class="problem__name">Six ways to ask for help</p>
-              <p>Chat GPT Help, Use Hint, Solution Approach, Complete Solution, tutorials and TA requests each ran on different rules. A stuck learner had to pick a support system before receiving any support.</p>
-            </div>
-          </div>
-
-          <p class="cost-lead">Personalisation surfaced as scattered features. A learner meeting them one at a time had no reason to read the platform as anything other than generic.</p>
+            <figcaption class="caption">The old home page. Eight sections at the same level, and nothing that says what to do next.</figcaption></figure>
+          <p class="cost-lead">Help had the same problem. A stuck learner had to choose between six help options before getting any help.</p>
           <figure class="paths">
             <div class="paths__frame" role="img" aria-label="Before: six separate help systems, Chat GPT Help, Use Hint, Solution Approach, Complete Solution, tutorials and TA requests. After: one escalating path, Companion first, then hints, then a TA with the attempt attached.">
               <div class="paths__row">
@@ -833,51 +953,71 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
               </div>
             </div>
           </figure>
-
-          <p class="pull">Two designers rebuilt the learner-facing experience. I owned Path-maker and the problem-solving workspace.</p>
         </section>
 
-        <section class="chapter" aria-labelledby="auditTitle">
-          <h2 class="h2" id="auditTitle">Three surfaces, <br>the same sorting job</h2>
-          <p class="body-p">Before designing anything, we audited the existing product surface by surface. I audited Path-maker and Problem Solving. Kishan audited Inside Class.</p>
-          <p class="body-p">Each module worked well enough on its own. Together they handed the learner a sorting job before any learning could start.</p>
+        <!-- Research -->
+        <section class="chapter" id="research" data-section="research" aria-labelledby="researchTitle">
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>04</b> / 09 ]</span><span class="band-name">Research</span></div>
+          <h2 class="h2" id="researchTitle">How I found the problems</h2>
+          <p class="body-p">I used four sources. Data told me which learners to talk to. Sessions with those learners showed what was hard. An audit of every screen showed where it happened. A benchmark helped with the coding workspace.</p>
 
-          <div class="carousel" data-carousel aria-label="The existing product, audited">
+          <ol class="steps">
+            <li class="step">
+              <p class="step__num">Step 01</p>
+              <h3 class="step__title">Picked learners using data</h3>
+              <p>I pulled learner data from Metabase and Mixpanel, our two data tools, and grouped learners by two numbers: how many classes they attended, and their problem-solving percentage (PSP), which is how much of their assigned practice they had solved.</p>
+              <div class="groups">
+                <div class="group"><b>Highly active</b><p>Attend most classes and solve most of their problems</p></div>
+                <div class="group"><b>In the middle</b><p>Attend around half of their classes</p></div>
+                <div class="group"><b>Least active</b><p>Rarely attend or practise</p></div>
+              </div>
+              <p>I spoke with learners from all three groups. A learner who is behind needs something different from a learner who is on track, so I wanted both.</p>
+            </li>
+            <li class="step">
+              <p class="step__num">Step 02</p>
+              <h3 class="step__title">Watched them use the current LMS</h3>
+              <p>In each session, learners did everyday tasks on the existing LMS while I watched. After the tasks, I asked what they wished it did.</p>
+            </li>
+            <li class="step">
+              <p class="step__num">Step 03</p>
+              <h3 class="step__title">Audited every screen</h3>
+              <p>I audited Path-maker and Problem Solving, and Kishan audited Inside Class. For each screen we noted what was on it, and what it cost a learner with little time.</p>
+              <div class="carousel" data-carousel aria-label="The existing product, audited">
             <div class="carousel__track" data-track>
               <figure class="slide">
                 <button class="slide__media" type="button" data-zoom="assets/scaler-ai-lms-old-home-overview.webp" aria-label="Expand the old home"><img src="assets/scaler-ai-lms-old-home-overview.webp" loading="lazy" alt="The old Path-maker home"></button>
                 <h3>Path-maker, the old home</h3>
-                <p>Eight modules at one visual level. Nothing on the page named the next action.</p>
+                <p>Eight sections at the same level. Nothing said what to do next.</p>
               </figure>
               <figure class="slide">
                 <button class="slide__media" type="button" data-zoom="assets/scaler-ai-lms-old-home-scroll.webp" aria-label="Expand the old home, scrolled"><img src="assets/scaler-ai-lms-old-home-scroll.webp" loading="lazy" alt="The old home scrolled, with activity rows and locked modules"></button>
                 <h3>The old home, scrolled</h3>
-                <p>Activity rows gave a title and a time. Locks gave no cause or route forward.</p>
+                <p>Each row gave only a title and a time. Locks gave no reason.</p>
               </figure>
               <figure class="slide">
                 <button class="slide__media" type="button" data-zoom="assets/scaler-ai-lms-inside-class-before-session.webp" aria-label="Expand the old class page"><img src="assets/scaler-ai-lms-inside-class-before-session.webp" loading="lazy" alt="The old Inside Class page"></button>
                 <h3>Inside Class, the old class page</h3>
-                <p>Watch Recording dominated. Nothing prepared the learner before the session.</p>
+                <p>The Watch Recording button took over. Nothing helped learners prepare for class.</p>
               </figure>
               <figure class="slide">
                 <button class="slide__media" type="button" data-zoom="assets/scaler-ai-lms-inside-class-before-revision-tools.webp" aria-label="Expand the old revision tools"><img src="assets/scaler-ai-lms-inside-class-before-revision-tools.webp" loading="lazy" alt="Flashcards, a Match Game and Revision Notes as separate features"></button>
                 <h3>Revision tools</h3>
-                <p>Flashcards, a Match Game and Revision Notes competed with each other after class.</p>
+                <p>Flashcards, a match game and revision notes, each a separate feature.</p>
               </figure>
               <figure class="slide">
                 <button class="slide__media" type="button" data-zoom="assets/scaler-ai-lms-problem-solving-before-workspace.webp" aria-label="Expand the old workspace"><img src="assets/scaler-ai-lms-problem-solving-before-workspace.webp" loading="lazy" alt="The old Problem Solving workspace with separate tabs"></button>
                 <h3>Problem Solving, the old workspace</h3>
-                <p>Statement, help, editor and history in separate tabs, one visible at a time.</p>
+                <p>The problem, help and past attempts in separate tabs, one visible at a time.</p>
               </figure>
               <figure class="slide">
                 <button class="slide__media" type="button" data-zoom="assets/scaler-ai-lms-old-feature-tours.webp" aria-label="Expand the old feature tours"><img src="assets/scaler-ai-lms-old-feature-tours.webp" loading="lazy" alt="The old problem screen with ChatGPT help, Expected Output and Companion tours open at the same time"></button>
                 <h3>Five feature tours, one screen</h3>
-                <p>ChatGPT help, Expected Output and Companion tours fired at once, with two more queued behind them.</p>
+                <p>Three feature tours popped up at once, with two more waiting behind them.</p>
               </figure>
               <figure class="slide">
                 <button class="slide__media" type="button" data-zoom="assets/scaler-ai-lms-problem-solving-before-submissions.webp" aria-label="Expand the old submissions table"><img src="assets/scaler-ai-lms-problem-solving-before-submissions.webp" loading="lazy" alt="The old submissions table"></button>
                 <h3>The old submissions table</h3>
-                <p>An answer and a runtime, detached from the error and the guidance used.</p>
+                <p>Only the answer and the run time, without the error or the help used.</p>
               </figure>
             </div>
             <div class="carousel__controls">
@@ -888,147 +1028,128 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
               </div>
             </div>
           </div>
+            </li>
+            <li class="step">
+              <p class="step__num">Step 04</p>
+              <h3 class="step__title">Studied LeetCode for the workspace</h3>
+              <p>LeetCode is a widely used coding practice site. I studied how it fits the problem, the code and the test results on one laptop screen, because learners said our workspace felt cramped.</p>
+            </li>
+          </ol>
         </section>
 
-        <!-- Problem -->
-        <div id="problem" data-section="problem">
-          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>03</b> / 06 ]</span><span class="band-name">Problem</span></div>
-          <h2 class="h2">Every surface reported status, <br>and none of it named an action</h2>
-          <section class="problem-story" aria-label="LMS problem">
-            <p class="body-p" style="margin-top:1.25rem">The audit produced four difficulties that followed a learner through the whole week, whichever surface they were on. Each session started with the learner translating a score into a decision.</p>
-            <figure class="feature" style="margin-bottom:0">
-              <button class="feature__frame" type="button" data-zoom="assets/scaler-ai-lms-problem-solving-before-help.webp" aria-label="Expand the old help panel">
-                <img src="assets/scaler-ai-lms-problem-solving-before-help.webp" width="2400" height="1307" loading="lazy" alt="The old help panel, with Use Hint, Solution Approach and Complete Solution as separate options">
-                <span class="feature__hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-              </button>
-              <figcaption class="caption">The old help panel. Hints, the solution approach and the complete solution each sat behind their own control, with no stated cost.</figcaption>
-            </figure>
-
-            <aside class="statement" aria-label="Core problem statement">
-              <div class="statement__avatar" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3Z"/></svg>
+        <!-- Insights -->
+        <section class="chapter" id="insights" data-section="insights" aria-labelledby="insightsTitle">
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>05</b> / 09 ]</span><span class="band-name">Insights</span></div>
+          <h2 class="h2" id="insightsTitle">What we learned, <br>and what it changed</h2>
+          <p class="body-p">Each insight shows where it came from and which design decision it led to. The decision numbers match the Final design section.</p>
+          <ol class="insights">
+            
+            <li class="insight">
+              <p class="insight__num">01</p>
+              <div>
+                <p class="insight__src"><span class="src">Learner sessions</span></p>
+                <h3 class="insight__title">Tired learners want today first</h3>
+                <p>After a full day of work, learners opened the LMS to find their next class or assignment. On the old home page, that sat below a contest countdown, promotions and performance charts.</p>
+                <p class="insight__led"><b>Led to</b> Decisions 1, 2 and 3: the weekly plan, To-Dos for Today and task cards</p>
               </div>
-              <div class="statement__bubble">
-                <p class="eyebrow">Core problem statement</p>
-                <p class="statement__text">"Give learners one place that reads the curriculum for them, so every session starts with a clear next action instead of a list of things that are incomplete."</p>
+            </li>
+            
+            <li class="insight">
+              <p class="insight__num">02</p>
+              <div>
+                <p class="insight__src"><span class="src">Learner sessions</span><span class="src">LeetCode benchmark</span></p>
+                <h3 class="insight__title">The coding workspace was too cramped</h3>
+                <p>The problem, the help and past submissions took turns in one panel next to the code editor. On a laptop screen, learners could see only one of them at a time.</p>
+                <p class="insight__led"><b>Led to</b> Decisions 7 and 10: one workspace, and past attempts beside the code</p>
               </div>
-            </aside>
-
-            <h3 class="issues-title">Four issues created this problem</h3>
-            <div class="issues">
-              <figure class="issue">
-                <div class="issue__media" aria-hidden="true">
-                  <p class="issue__label">Scores without a next step</p>
-                  <div class="mini-card mini-list">
-                    <div class="mini-head">Your progress <span>Today</span></div>
-                    <div class="mini-list__row"><span>Rank</span><span class="mini-pill">No action</span></div>
-                    <div class="mini-list__row"><span>PSP percentage</span><span class="mini-pill">No action</span></div>
-                    <div class="mini-list__row"><span>Attendance</span><span class="mini-pill">No action</span></div>
-                    <div class="mini-list__row"><span>Module locked</span><span class="mini-pill">No reason given</span></div>
-                  </div>
-                </div>
-                <figcaption>
-                  <h4>Status arrived without direction</h4>
-                  <p>Locks, completion percentages, PSP scores, ranks and attendance reported where a learner stood. None of it connected to an action in that day's plan.</p>
-                </figcaption>
-              </figure>
-              <figure class="issue">
-                <div class="issue__media" aria-hidden="true">
-                  <p class="issue__label">One module per team</p>
-                  <div class="mini-pages" style="grid-template-columns:repeat(2,1fr)">
-                    <div class="mini-card mini-page"><b>Class</b><i>Recording</i><i>Notes</i></div>
-                    <div class="mini-card mini-page"><b>Feedback</b><i>Ratings</i><i>Comments</i></div>
-                    <div class="mini-card mini-page"><b>Practice</b><i>Assignments</i><i>Problems</i></div>
-                    <div class="mini-card mini-page"><b>Progress</b><i>Rank</i><i>PSP</i></div>
-                  </div>
-                </div>
-                <figcaption>
-                  <h4>The structure mirrored the teams behind it</h4>
-                  <p>Class, feedback, practice and progress were separate modules because they were separate teams. Learners were left to join them up into a week.</p>
-                </figcaption>
-              </figure>
-              <figure class="issue">
-                <div class="issue__media" aria-hidden="true">
-                  <p class="issue__label">One tab at a time</p>
-                  <div class="mini-card">
-                    <div class="mini-tabs"><span class="on">Question</span><span>Chat GPT Help</span><span>Help with Problem Solving</span><span>Submissions</span></div>
-                    <div class="mini-body"><i></i><i></i><i></i><i></i><i></i></div>
-                    <div class="mini-launch">Launch VS Code Workspace ↗</div>
-                  </div>
-                </div>
-                <figcaption>
-                  <h4>Context broke at the moment it was needed</h4>
-                  <p>Inside a coding problem, the statement, the help and the submission history took turns in one panel, and lab problems sent the code out to a separate VS Code launch.</p>
-                </figcaption>
-              </figure>
-              <figure class="issue">
-                <div class="issue__media" aria-hidden="true" style="justify-content:center">
-                  <p class="issue__label">Six ways to ask for help</p>
-                  <div class="mini-chips"><span>Chat GPT Help</span><span>Use Hint</span><span>Solution Approach</span><span>Complete Solution</span><span>Tutorials</span><span>TA request</span></div>
-                  <p class="mini-q">Which one do I pick?</p>
-                </div>
-                <figcaption>
-                  <h4>Help had no continuous home</h4>
-                  <p>Six parallel help systems ran in Problem Solving. On the home, nothing revealed why something was recommended or where the Companion fitted.</p>
-                </figcaption>
-              </figure>
-            </div>
-          </section>
-
-          <h2 class="h2">What the audit found</h2>
-          <p class="body-p research-intro">I audited <strong>Path-maker</strong> and <strong>Problem Solving</strong>, and Kishan audited <strong>Inside Class</strong>. Each surface was read for two things: what was on the page, and what it cost a learner with limited time.</p>
-          <div class="research-groups">
-            <section class="research-group" aria-labelledby="pmNotes">
-              <h3 class="research-group__title" id="pmNotes">Path-maker notes</h3>
-              <div class="notes">
-                <article class="note"><p class="note__label">Path-maker audit</p><p class="note__text">Every module works in isolation, so the page hands over a sorting job before any learning can start.</p></article>
-                <article class="note"><p class="note__label">Path-maker audit</p><p class="note__text">Nothing identifies a single most important action, and no time-aware hierarchy exists to produce one.</p></article>
-                <article class="note"><p class="note__label">Path-maker audit</p><p class="note__text">Rank, PSP percentage and deficit prompts describe performance without naming an action.</p></article>
+            </li>
+            
+            <li class="insight">
+              <p class="insight__num">03</p>
+              <div>
+                <p class="insight__src"><span class="src">Learner sessions</span></p>
+                <h3 class="insight__title">Learners wanted context before class</h3>
+                <p>The class page only showed class details and a Watch Recording button. Learners asked for something to read before joining.</p>
+                <p class="insight__led"><b>Led to</b> Decision 6: the pre-read, built by Kishan with the program team and instructors</p>
               </div>
-            </section>
-            <section class="research-group" aria-labelledby="psNotes">
-              <h3 class="research-group__title" id="psNotes">Problem Solving notes</h3>
-              <div class="notes">
-                <article class="note"><p class="note__label">Problem Solving audit</p><p class="note__text">The scoreboard arrives before the purpose of any single problem.</p></article>
-                <article class="note"><p class="note__label">Problem Solving audit</p><p class="note__text">Statement, help and history share one panel, so only one sits beside the editor at a time.</p></article>
-                <article class="note"><p class="note__label">Problem Solving audit</p><p class="note__text">Submissions record an answer and a runtime, detached from the error, the guidance used and the next attempt.</p></article>
+            </li>
+            
+            <li class="insight">
+              <p class="insight__num">04</p>
+              <div>
+                <p class="insight__src"><span class="src">Screen audit</span></p>
+                <h3 class="insight__title">Six ways to ask for help, and no way to choose</h3>
+                <p>ChatGPT Help, Use Hint, Solution Approach, Complete Solution, tutorials and TA requests each worked differently. A stuck learner had to pick a help option before getting any help.</p>
+                <p class="insight__led"><b>Led to</b> Decision 8: one help path</p>
               </div>
-            </section>
-          </div>
+            </li>
+            
+            <li class="insight">
+              <p class="insight__num">05</p>
+              <div>
+                <p class="insight__src"><span class="src">Screen audit</span></p>
+                <h3 class="insight__title">Scores and locks gave no next step</h3>
+                <p>Rank, PSP, attendance and locked modules showed where a learner stood. None of them said what to do next.</p>
+                
+                <p class="insight__led"><b>Led to</b> Decisions 3 and 4: a next step on every score, and locks that say how to open them</p>
+              </div>
+            </li>
+            
+            <li class="insight">
+              <p class="insight__num">06</p>
+              <div>
+                <p class="insight__src"><span class="src">Screen audit</span></p>
+                <h3 class="insight__title">Reading the answer was the cheapest route</h3>
+                <p>Hints were free and the full solution cost half the score. The easiest way through a problem was to read the answer.</p>
+                <p class="insight__led"><b>Led to</b> Decision 9: shortcuts that show their cost up front</p>
+              </div>
+            </li>
+            
+            <li class="insight">
+              <p class="insight__num">07</p>
+              <div>
+                <p class="insight__src"><span class="src src--biz">Business ask</span></p>
+                <h3 class="insight__title">Companion needed a home</h3>
+                <p>Companion, the AI helper, was a button on the problem screen and missing from the home page. Scaler 3.0 made it part of the program, so it had to sit where learners work.</p>
+                
+                <p class="insight__led"><b>Led to</b> Decisions 5 and 8, and Companion at every step of the week</p>
+              </div>
+            </li>
+          </ol>
 
           <section class="constraints" aria-labelledby="constraintsTitle">
-            <h3 class="research-group__title" id="constraintsTitle">Constraints I had to work with</h3>
+            <h3 class="research-group__title" id="constraintsTitle">Limits I had to work with</h3>
             <div class="constraints__grid">
               <article class="constraint">
                 <p class="constraint__num">01</p>
-                <h4>Attention is the constraint</h4>
-                <p>Learners arrive in short, irregular sessions around a full-time job. Every screen had to earn its place in a 40-minute session.</p>
+                <h4>Little time</h4>
+                <p>Learners study in short sessions around a full-time job. Every screen had to be worth their time.</p>
               </article>
               <article class="constraint">
                 <p class="constraint__num">02</p>
-                <h4>Two owners, one experience</h4>
-                <p>Two designers worked on the three surfaces in parallel, and I owned Path-maker and Problem Solving. The surfaces had to share one strategy and ship as one experience.</p>
+                <h4>Two designers, one product</h4>
+                <p>Kishan and I worked on different parts at the same time. All three parts had to follow one plan and feel like one product.</p>
               </article>
               <article class="constraint">
                 <p class="constraint__num">03</p>
-                <h4>Learners already knew the old flows</h4>
-                <p>Shipping every surface at once would stack three unfamiliar interaction models onto the same seven days, so the release had to be phased.</p>
+                <h4>Learners knew the old LMS</h4>
+                <p>Changing everything at once would confuse people. We released one part at a time and let learners switch back to the old view.</p>
               </article>
             </div>
           </section>
 
-          <h2 class="h2">Three principles across the learner's week</h2>
-          <p class="body-p">Based on the audit, three principles ran through all three surfaces:</p>
+          <h2 class="h2">Three rules for every screen</h2>
+          <p class="body-p">From these insights, we set three rules that all three parts follow:</p>
           <div class="principles">
-            <article class="principle"><b>01</b><p>Name one next action, always.</p></article>
-            <article class="principle"><b>02</b><p>Put the context for that action next to it.</p></article>
-            <article class="principle"><b>03</b><p>Keep help inside the workflow, never one tab away.</p></article>
+            <article class="principle"><b>01</b><p>Always show one next step.</p></article>
+            <article class="principle"><b>02</b><p>Put what the learner needs right next to that step.</p></article>
+            <article class="principle"><b>03</b><p>Keep help inside the task, never in another tab.</p></article>
           </div>
           <div class="shots shots--principles">
-            <p class="shots__lead">The three surfaces in their final design, each built on the same three principles.</p>
+            <p class="shots__lead">The three parts in their final design, each following the same three rules.</p>
             <figure class="shot">
               <figcaption class="shot__head">
-                <div><span class="shot__num">01</span><h4>Path-maker</h4><p>Principle 01, one next action. The Weekly Plan opens on To-Dos for Today, with a Now marker at the current time.</p></div>
+                <div><span class="shot__num">01</span><h4>Path-maker</h4><p>Rule 01, one next step. The weekly plan opens on To-Dos for Today, with a line marking the current time.</p></div>
                 <button class="shot__expand" type="button" data-zoom="assets/scaler-ai-lms-home-now-marker.webp" data-alt="Path-maker final design: the Weekly Plan with a missed module kept in its slot, To-Dos for Today and a Now marker at 8:40 PM" aria-label="Expand Path-maker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Expand</button>
               </figcaption>
               <div class="shot__frame" tabindex="0" role="region" aria-label="Path-maker, scrollable">
@@ -1038,7 +1159,7 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             </figure>
             <figure class="shot">
               <figcaption class="shot__head">
-                <div><span class="shot__num">02</span><h4>Inside Class</h4><p>Principle 02, context next to the action. The lesson reads beside the recording, with the transcript and chapters under it.</p></div>
+                <div><span class="shot__num">02</span><h4>Inside Class</h4><p>Rule 02, what you need next to the step. The lesson sits beside the recording, with the transcript and chapters under it.</p></div>
                 <button class="shot__expand" type="button" data-zoom="assets/scaler-ai-lms-ic-new-recording.webp" data-alt="Inside Class final design: the Linked lists lesson beside the class recording, with the transcript and chapters under the video" aria-label="Expand Inside Class"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Expand</button>
               </figcaption>
               <div class="shot__frame" tabindex="0" role="region" aria-label="Inside Class, scrollable">
@@ -1048,7 +1169,7 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             </figure>
             <figure class="shot">
               <figcaption class="shot__head">
-                <div><span class="shot__num">03</span><h4>Problem Solving</h4><p>Principle 03, help inside the workflow. The statement, the editor, test results and Companion share one screen.</p></div>
+                <div><span class="shot__num">03</span><h4>Problem Solving</h4><p>Rule 03, help inside the task. The problem, the code editor, test results and Companion share one screen.</p></div>
                 <button class="shot__expand" type="button" data-zoom="assets/scaler-ai-lms-ps-workspace-attempt.webp" data-alt="Problem Solving final design: the statement, the code editor, test results and a Companion hint in one view" aria-label="Expand Problem Solving"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Expand</button>
               </figcaption>
               <div class="shot__frame" tabindex="0" role="region" aria-label="Problem Solving, scrollable">
@@ -1057,17 +1178,18 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
               </div>
             </figure>
           </div>
-        </div>
+        </section>
 
         <!-- Iterations -->
         <section class="iterations" id="iterations" data-section="iterations" aria-labelledby="iterTitle">
-          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>04</b> / 06 ]</span><span class="band-name">Iterations</span></div>
-          <h2 class="h2" id="iterTitle">Two directions I explored <br>before the weekly plan</h2>
-          <p class="body-p" style="max-width:46rem">Two directions for Path-maker reached a reviewable state before being dropped. Both were built to answer the wrong question.</p>
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>06</b> / 09 ]</span><span class="band-name">Options and trade-offs</span></div>
+          <h2 class="h2" id="iterTitle">Options I tried, <br>and the trade-offs</h2>
+          <p class="body-p" style="max-width:46rem">Path-maker went through four versions: a full class list, a checklist, class cards with difficulty levels, and finally the weekly plan. The first three answered "what is in this program?" A learner with little time was asking "what do I do now?"</p>
+          <p class="group-eyebrow" style="margin:56px 0 0">Path-maker <span>· owned by me</span></p>
 
           <article class="iteration">
-            <h3>Path-maker as the full class list <span class="x" role="img" aria-label="This direction did not work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span></h3>
-            <p>Path-maker opened as the whole program laid out class by class: every phase expanded into modules, every module into classes, every class into primer, live session, assignment and problem set. It looked right because it was complete, and completeness is easy to defend in a review.</p>
+            <h3>Option A: the full class list <span class="x" role="img" aria-label="This direction did not work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span></h3>
+            <p>The home page showed the whole program, class by class. Every module opened into its classes, and every class into its pre-read, live session, assignment and problems. It looked complete, which made it easy to approve in a review.</p>
             <div class="iteration__stage">
               <figure class="feature" style="margin:0">
                 <button class="feature__frame feature__frame--crop" type="button" data-zoom="assets/scaler-ai-lms-exploration-class-list.jpg" aria-label="Expand dropped direction A">
@@ -1076,20 +1198,20 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
                 </button>
               </figure>
               <div class="bubble bubble--left bubble--plain" style="top:2%">
-                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>It answered what is in this program. A learner with 40 minutes was asking what to do now.</p></div>
+                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>It showed what is in the program. The learner wanted to know what to do now.</p></div>
               </div>
               <div class="bubble bubble--right bubble--plain" style="top:0">
-                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>Every item sat at the same visual weight, so the page still handed over a sorting job.</p></div>
+                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>Every item looked equally important, so the learner still had to sort through it all.</p></div>
               </div>
               <div class="bubble bubble--right bubble--plain" style="top:52%">
-                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>The page grew with the curriculum, while the learner's attention stayed the same.</p></div>
+                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>The page got longer as the program grew. The learner's time did not.</p></div>
               </div>
             </div>
           </article>
 
           <article class="iteration">
-            <h3>The same list as a completion checklist <span class="x" role="img" aria-label="This direction did not work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span></h3>
-            <p>The second attempt kept the structure and added state to it. A checkbox sat on every primer, class, assignment and question, and completion rolled up from item to class to module to phase.</p>
+            <h3>Option B: the same list as a checklist <span class="x" role="img" aria-label="This direction did not work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span></h3>
+            <p>The second option kept the list and added a checkbox to every pre-read, class, assignment and question. Progress added up from each item to the class, the module and the phase.</p>
             <div class="iteration__stage">
               <figure class="feature" style="margin:0">
                 <button class="feature__frame feature__frame--crop" type="button" data-zoom="assets/scaler-ai-lms-exploration-class-checklist.jpg" aria-label="Expand dropped direction B">
@@ -1098,23 +1220,46 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
                 </button>
               </figure>
               <div class="bubble bubble--left bubble--plain" style="top:6%">
-                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>For a learner already behind, the loudest thing on the page became what they had not done.</p></div>
+                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>For a learner who was behind, the biggest thing on the page was everything they had not done.</p></div>
               </div>
               <div class="bubble bubble--right bubble--plain" style="top:4%">
-                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>Ticking every box said nothing about whether the learner could solve the next problem.</p></div>
+                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>Ticking boxes did not show whether the learner could solve the next problem.</p></div>
               </div>
               <div class="bubble bubble--left bubble--plain" style="top:56%">
-                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>It moved sequencing onto the learner, when the system already held enough to sequence the week.</p></div>
+                <div class="bubble__card"><p class="eyebrow">What was wrong</p><p>The learner still had to decide the order. The system already knew enough to decide it for them.</p></div>
               </div>
             </div>
           </article>
-          <p class="pull" style="margin-top:4rem">Both described the program instead of naming the next action. The shipped version starts from the opposite end: one week, one clear next action, and the rest of the curriculum reachable rather than resident.</p>
+          <article class="iteration">
+            <h3>Option C: class cards with difficulty levels <span class="x" role="img" aria-label="This direction did not work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span></h3>
+            <p>The third option turned each class into a card with a difficulty level, so learners could judge a class before opening it.</p>
+          </article>
+          <p class="pull" style="margin-top:4rem">The final version, the weekly plan, starts from the learner's day: one week, one clear next step, and the rest of the program one click away.</p>
+
+          <p class="group-eyebrow" style="margin:96px 0 0">Problem Solving <span>· owned by me</span></p>
+          <article class="iteration" style="margin-top:28px">
+            <h3>A reference for the workspace</h3>
+            <p>I used LeetCode as the reference for fitting the problem, the code and the results on one laptop screen.</p>
+          </article>
+
+          <h3 class="mini-title" style="margin-top:96px">Trade-offs I made</h3>
+          <div class="table-card">
+            <table class="plain-table">
+              <thead><tr><th>Choice</th><th>What we gained</th><th>What we gave up</th><th>How we handled it</th></tr></thead>
+              <tbody>
+                <tr><td>Show one week on the home page, not the whole program</td><td>A short page with a clear next step</td><td>The full view of the program</td><td>Classroom View shows the whole program, one click away (decision 11)</td></tr>
+                <tr><td>Make hints and the full solution cost points</td><td>Learners see the cost before they read the answer</td><td>A learner who is truly stuck loses points</td><td>The full solution stays available, and the cost is shown before it opens (decision 9)</td></tr>
+                <tr><td>Release one part at a time, and keep Switch to old view</td><td>Learners could get used to it slowly, and chose it for themselves</td><td>Slower adoption, with two versions live at once</td><td>We tracked how many learners chose the new LMS (59.3% of the first group)</td></tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <!-- Final design -->
         <section id="final-design" data-section="final-design" aria-labelledby="finalTitle">
-          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>05</b> / 06 ]</span><span class="band-name">Final design</span></div>
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>07</b> / 09 ]</span><span class="band-name">Final design</span></div>
           <h2 class="h2 breakdown-title" id="finalTitle">The final design, <br>piece by piece</h2>
+          <p class="body-p">Each decision starts with the insight behind it.</p>
 
           <p class="group-eyebrow" id="fd-path-maker" data-sub="fd-path-maker">Path-maker <span>· owned by me</span></p>
           <figure class="feature ba-figure ba-figure--home">
@@ -1164,11 +1309,12 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             </ol>
             <figcaption class="caption">The home, before and after. Drag the handle to compare, or hover a change below to see where it sits on each screen.</figcaption>
           </figure>
-          <h3 class="sub">1. A Weekly Plan replaced the dashboard</h3>
+          <h3 class="sub">1. A weekly plan replaced the dashboard</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>The home showed the full curriculum and left the learner to work out which part applied to today.</p></li>
-            <li><p class="solution__label">What I did</p><p>I scoped the page to one week. Activities organise by date, priority and availability, and everything beyond the week stays reachable rather than resident, so the curriculum can grow without the home page growing with it.</p></li>
-            <li><p class="solution__label">How the compression worked</p><p>Four moves carried it: complete journey to current week, curriculum status to one clear action, generic activity row to context-rich task, and hidden dependency to explained unlock.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 01, from learner sessions. Learners wanted today first.</p></li>
+            <li><p class="solution__label">Problem</p><p>The home page showed the whole program and left the learner to work out what applied to today.</p></li>
+            <li><p class="solution__label">What I did</p><p>I limited the page to one week. Tasks are sorted by date, priority and whether they are open yet. Everything beyond this week is one click away, so the page stays short as the program grows.</p></li>
+            <li><p class="solution__label">How it helps</p><p>The learner sees this week only, and the next step is at the top.</p></li>
           </ul>
           <figure class="feature">
             <button class="feature__frame feature__frame--copper feature__frame--crop" type="button" data-zoom="assets/path-maker-final-default-state.png" aria-label="Expand the Weekly Plan">
@@ -1178,11 +1324,12 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">The Weekly Plan. The week became the unit of the page.</figcaption>
           </figure>
 
-          <h3 class="sub">2. A Now marker and To-Dos for Today named one priority</h3>
+          <h3 class="sub">2. A "Now" line and To-Dos for Today show what comes first</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>Calendar, contests, pending actions, practice and promotions all claimed the same level of attention.</p></li>
-            <li><p class="solution__label">What I did</p><p>A live Now marker tracks the current moment in the plan, and To-Dos for Today carries the immediate set.</p></li>
-            <li><p class="solution__label">How it solves it</p><p>Hierarchy comes from time instead of editorial preference. Above the marker is behind the learner, below it is ahead, and the day collapses to the two or three items that are live.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 01, from learner sessions.</p></li>
+            <li><p class="solution__label">Problem</p><p>The calendar, contests, pending tasks, practice and promotions all looked equally important.</p></li>
+            <li><p class="solution__label">What I did</p><p>A live "Now" line marks the current time in the plan. To-Dos for Today holds only what is due today.</p></li>
+            <li><p class="solution__label">How it helps</p><p>Time decides the order. Above the line is done or missed, below it is coming up, and today shrinks to the two or three things that matter.</p></li>
           </ul>
           <figure class="feature">
             <button class="feature__frame feature__frame--copper" type="button" data-zoom="assets/scaler-ai-lms-home-now-marker.webp" aria-label="Expand: Weekly Plan with To-Dos for Today and the live Now marker at 8:40 PM">
@@ -1192,12 +1339,13 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">To-Dos for Today and the live Now marker. Above the marker is behind the learner, below it is ahead.</figcaption>
           </figure>
 
-          <h3 class="sub">3. Task cards carried their own context</h3>
+          <h3 class="sub">3. Each task card explains itself</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>Activity rows gave a title and a time, so deciding whether to open one meant opening it.</p></li>
-            <li><p class="solution__label">What I did</p><p>Each card carries topic, type, instructor, duration, status, the reason it is in the plan and the next action.</p></li>
-            <li><p class="solution__label">How it solves it</p><p>The open-or-skip decision now happens before the click. The card structure is generic, so onboarding steps sit in the plan in the same shape as a live class.</p></li>
-            <li><p class="solution__label">Scores with a next step</p><p>A score never arrives alone. A contest at 42/100 carries Reattempt, an expired one carries Request Attempt, and a mock interview shows its days left beside Attempt.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insights 01 and 05, from learner sessions and the screen audit.</p></li>
+            <li><p class="solution__label">Problem</p><p>Each row showed only a title and a time, so learners had to open it to know what it was.</p></li>
+            <li><p class="solution__label">What I did</p><p>Each card shows the topic, type, instructor, duration, status, why it is in the plan, and the next step.</p></li>
+            <li><p class="solution__label">How it helps</p><p>Learners can decide before they click. The same card works for every task, from a live class to an onboarding step.</p></li>
+            <li><p class="solution__label">Scores</p><p>Every score comes with a next step. A contest at 42/100 shows Reattempt. An expired one shows Request Attempt. A mock interview shows the days left and Attempt.</p></li>
           </ul>
           <figure class="feature">
             <button class="feature__frame feature__frame--copper feature__frame--crop" type="button" data-zoom="assets/path-maker-final-default-scrolled.png" aria-label="Expand the task cards">
@@ -1214,11 +1362,12 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">The same card for every result. The score and the action that follows it sit together.</figcaption>
           </figure>
 
-          <h3 class="sub">4. Locks explained themselves</h3>
+          <h3 class="sub">4. Locked items say how to unlock them</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>Locked modules and labels such as "AI Infused Learning 3/4/5" signalled restriction without cause or route forward.</p></li>
-            <li><p class="solution__label">What I did</p><p>Locked modules and the Careers Hub stay visible with the condition required to open them.</p></li>
-            <li><p class="solution__label">How it solves it</p><p>A lock that states its own condition turns a dead end into a goal. The learner can see what the program expects next without having to ask.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 05, from the screen audit.</p></li>
+            <li><p class="solution__label">Problem</p><p>Locked modules and labels like "AI Infused Learning 3/4/5" said something was closed, but not why or how to open it.</p></li>
+            <li><p class="solution__label">What I did</p><p>Locked modules and the Careers Hub stay visible and say what the learner needs to do to open them.</p></li>
+            <li><p class="solution__label">How it helps</p><p>A lock becomes a goal. The learner knows what to do next without asking anyone.</p></li>
           </ul>
           <figure class="feature">
             <button class="feature__frame feature__frame--plain feature__frame--narrow" type="button" data-zoom="assets/scaler-ai-lms-careers-unlock-steps.webp" aria-label="Expand: Three cards, 1 of 4 to 3 of 4 steps to unlock the Careers portal: watch the certification video, build a resume, and a locked Linux Shell Scripting mock interview">
@@ -1228,11 +1377,12 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">The Careers portal unlocks in steps. Each card names its condition and the action that clears it.</figcaption>
           </figure>
 
-          <h3 class="sub">5. Companion sat beside the plan</h3>
+          <h3 class="sub">5. Companion sits next to the plan</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>Companion was a button in the problem screen header and absent from the home, with no knowledge of what the learner was working on.</p></li>
-            <li><p class="solution__label">What I did</p><p>Companion opens beside the plan with suggested prompts and carries the conversation without removing the learner from the task.</p></li>
-            <li><p class="solution__label">How it solves it</p><p>Asking for help no longer costs the learner their place. The suggested prompts remove the blank-page problem, so support arrives inside the work.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 07, a business ask. Scaler 3.0 made Companion part of the program.</p></li>
+            <li><p class="solution__label">Problem</p><p>Companion was a button on the problem screen, missing from the home page, and did not know what the learner was working on.</p></li>
+            <li><p class="solution__label">What I did</p><p>Companion opens beside the plan with suggested questions, and the learner stays on their task.</p></li>
+            <li><p class="solution__label">How it helps</p><p>Asking for help no longer means losing your place. Suggested questions help learners who do not know what to ask.</p></li>
           </ul>
           <figure class="feature">
             <button class="feature__frame feature__frame--copper" type="button" data-zoom="assets/path-maker-final-companion-panel.png" aria-label="Expand the Companion panel">
@@ -1242,12 +1392,14 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">Companion opens beside the plan, so the task stays on screen.</figcaption>
           </figure>
 
-          <p class="group-eyebrow" id="fd-inside-class" data-sub="fd-inside-class">Inside Class</p>
-          <h3 class="sub">6. One class became four connected moments</h3>
+          <p class="group-eyebrow" id="fd-inside-class" data-sub="fd-inside-class">Inside Class <span>· owned by Kishan, my manager</span></p>
+          <h3 class="sub">6. Each class has four parts: prepare, attend, practise, revise</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>The class page opened on a Watch Recording button. Nothing prepared the learner before the session, and Assignment and Feedback sat behind locked tabs with no reason given.</p></li>
-            <li><p class="solution__label">What changed</p><p>Each session is organised around prepare, attend, practise and revisit. A Class Rail holds Pre-read, Live Class, Assignments and Practice in view throughout, and locked states say what opens next.</p></li>
-            <li><p class="solution__label">After the session</p><p>Recording, chapters, transcript highlights, personal notes, lecture notes, quizzes and flashcards stay attached to that class.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 03, from learner sessions. Learners asked for context before class.</p></li>
+            <li><p class="solution__label">Owner</p><p>Kishan led this part. The pre-read content was built with the program team and instructors.</p></li>
+            <li><p class="solution__label">Problem</p><p>The class page opened on a Watch Recording button. Nothing helped learners prepare, and the Assignment and Feedback tabs were locked with no reason given.</p></li>
+            <li><p class="solution__label">What changed</p><p>A side rail keeps the pre-read, live class, assignments and practice in view. The pre-read mixes reading with short activities like questions, code and ordering tasks, so it is not just reading. Locked items say what opens them.</p></li>
+            <li><p class="solution__label">After class</p><p>The recording has marked key moments, the instructor's code, notes, quizzes and flashcards, all attached to that class.</p></li>
           </ul>
           <figure class="feature ba-figure ba-figure--class">
             <div class="ba__controls">
@@ -1462,11 +1614,12 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             </ol>
             <figcaption class="caption">Where Problem Solving starts. Drag the handle to compare, or hover a change below to see where it sits on each screen.</figcaption>
           </figure>
-          <h3 class="sub">7. One workspace held the whole attempt</h3>
+          <h3 class="sub">7. The whole attempt fits on one screen</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>The statement, help and submissions took turns in one panel beside the editor, and lab problems sent the code out to a separate VS Code launch.</p></li>
-            <li><p class="solution__label">What I did</p><p>Problem, editor, test cases, submissions and Companion share a single timed workspace, in light and dark themes. All Problem Space pulls assignments, contests and mock interviews into one searchable entry point. The same layout carries code, frontend preview, VS Code launches, multiple choice, drag-to-fill and short-answer problems.</p></li>
-            <li><p class="solution__label">How it solves it</p><p>Nothing the learner needs during an attempt is more than a glance away, so rechecking the statement or a previous run costs nothing.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 02, from learner sessions and the LeetCode benchmark.</p></li>
+            <li><p class="solution__label">Problem</p><p>The problem, help and submissions took turns in one panel next to the editor, and lab problems sent learners out to a separate VS Code window.</p></li>
+            <li><p class="solution__label">What I did</p><p>The problem, editor, test cases, submissions and Companion share one timed workspace, in light and dark themes. One searchable list now holds assignments, contests and mock interviews. The same layout works for code, frontend preview, VS Code, multiple choice, drag-to-fill and short-answer problems.</p></li>
+            <li><p class="solution__label">How it helps</p><p>Everything needed during an attempt is visible at a glance, even on a laptop screen.</p></li>
           </ul>
           <figure class="feature ba-figure ba-figure--workspace">
             <div class="ba__controls">
@@ -1605,11 +1758,12 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             </figure>
           </div>
 
-          <h3 class="sub">8. Six help systems became one path</h3>
+          <h3 class="sub">8. Six help options became one path</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>A stuck learner had to choose a support system before receiving any support.</p></li>
-            <li><p class="solution__label">What I did</p><p>Support escalates along a single path, from Companion hints through to a TA by text or video.</p></li>
-            <li><p class="solution__label">How it solves it</p><p>Removing the choice removes the decision that was blocking help. Companion reads the failing test and earlier threads, so its first nudge is about this attempt. The conversation is saved as the learner escalates, so a TA arrives with a record of what has already been tried.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 04 from the screen audit, and Insight 07, a business ask.</p></li>
+            <li><p class="solution__label">Problem</p><p>A stuck learner had to choose a help option before getting any help.</p></li>
+            <li><p class="solution__label">What I did</p><p>Help now follows one path: Companion hints first, then a teaching assistant (TA) by text or video.</p></li>
+            <li><p class="solution__label">How it helps</p><p>There is nothing to choose. Companion reads the failing test and earlier chats, so its first hint is about this attempt. When the learner moves to a TA, the conversation goes with them, so the TA can see what was already tried.</p></li>
           </ul>
           <div class="shots shots--principles shots--companion">
             <p class="shots__lead">Companion inside the attempt, as the first step of one escalating path.</p>
@@ -1657,11 +1811,12 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             </table>
           </div>
 
-          <h3 class="sub" style="margin-top:clamp(7rem,12vw,9.5rem)">9. Scored friction made the cost of a shortcut explicit</h3>
+          <h3 class="sub" style="margin-top:clamp(7rem,12vw,9.5rem)">9. Shortcuts show their cost up front</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>On a platform where the answer is always available, the easiest path is to read it. Hints were free and the complete solution cost half the score, so reading the answer was the cheapest route.</p></li>
-            <li><p class="solution__label">What I did</p><p>Hints reduce the available score. Revealing the complete solution sets it to zero, and the cost is stated before the learner commits.</p></li>
-            <li><p class="solution__label">Why keep the shortcut</p><p>Someone genuinely stuck still needs it. It stays available, and it is no longer the cheapest route through the problem.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 06, from the screen audit.</p></li>
+            <li><p class="solution__label">Problem</p><p>Hints were free and the full solution cost half the score, so reading the answer was the easiest route.</p></li>
+            <li><p class="solution__label">What I did</p><p>Hints lower the score a learner can get. Opening the full solution sets it to zero. The cost is shown before the learner opens it.</p></li>
+            <li><p class="solution__label">Why keep it</p><p>A learner who is truly stuck still needs the answer. It stays available. It is just no longer the cheapest route.</p></li>
           </ul>
           <figure class="feature">
             <button class="feature__frame feature__frame--copper" type="button" data-zoom="assets/scaler-ai-lms-theme-solution-light.webp" aria-label="Expand the solution view">
@@ -1671,11 +1826,12 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">The cost of a shortcut, stated up front.</figcaption>
           </figure>
 
-          <h3 class="sub">10. Submission history connected to the next attempt</h3>
+          <h3 class="sub">10. Past attempts help with the next one</h3>
           <ul class="solution">
-            <li><p class="solution__label">Problem identified</p><p>The submission table recorded an answer and a runtime, detached from the error and the guidance used.</p></li>
-            <li><p class="solution__label">What I did</p><p>Submission history separates Accepted, Wrong Answer, Time Limit and Compile Error, and sits beside the code. Any run can be compared with a reference solution, with a short note on why that approach works.</p></li>
-            <li><p class="solution__label">How it solves it</p><p>A failed run reads as a next step rather than a score. The learner can see what changed between attempts without leaving the editor.</p></li>
+            <li class="why-row"><p class="solution__label">Why</p><p>Insight 02, from learner sessions.</p></li>
+            <li><p class="solution__label">Problem</p><p>The submissions table showed only the answer and the run time. It did not show the error or the help that was used.</p></li>
+            <li><p class="solution__label">What I did</p><p>Submissions are sorted into Accepted, Wrong Answer, Time Limit and Compile Error, and sit beside the code. Any attempt can be compared with a model solution, with a short note on why that approach works.</p></li>
+            <li><p class="solution__label">How it helps</p><p>A failed attempt points to the next one. The learner can see what changed without leaving the editor.</p></li>
           </ul>
           <figure class="feature">
             <button class="feature__frame feature__frame--copper" type="button" data-zoom="assets/scaler-ai-lms-ps-compare-reference.webp" aria-label="Expand: Submission history beside a side-by-side comparison of the learner submission and the reference solution, with a Why this approach note">
@@ -1685,13 +1841,100 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">A failed run that points at the next attempt, with the reference one click away.</figcaption>
           </figure>
 
-          <h2 class="h2 beyond-title">Work that went beyond <br>the brief</h2>
-          <p class="body-p beyond-intro">The brief was a home page and two connected surfaces. Four pieces of the work were not in it.</p>
+          <p class="group-eyebrow" id="fd-companion" data-sub="fd-companion">Companion <span>· across all three parts</span></p>
+          <h3 class="sub">Companion at every step of the week</h3>
+          <p class="body-p">Companion is Scaler's AI helper. Scaler 3.0 made it part of the program, so it could not sit on one screen. It shows up on the home page, inside a class and while practising. In each place, it starts from what the learner is doing on that screen.</p>
+          <ol class="cmp-route" aria-label="Where Companion shows up">
+            <li><b>Plan</b><span>Home page</span></li>
+            <li><b>Prepare and attend</b><span>Inside Class</span></li>
+            <li><b>Practise</b><span>Problem Solving</span></li>
+            <li><b>Get help</b><span>Companion, then a TA</span></li>
+          </ol>
 
-          <h3 class="sub" style="margin-top:3.5rem">11. A journey model that became Classroom View</h3>
+          <div class="cmp-stage">
+            <p class="cmp-stage__label">Plan · Path-maker <span>· owned by me</span></p>
+            <div class="shots shots--cmp">
+            <figure class="shot">
+              <figcaption class="shot__head">
+                <div><span class="shot__num">01</span><h4>Meet Companion on day one</h4><p>On the first day, a short tip introduces Companion and says it can help any time the learner is stuck.</p></div>
+                <button class="shot__expand" type="button" data-zoom="assets/scaler-ai-lms-companion-pm-intro.webp" data-alt="The home page on the first day, with a Meet your Companion tip next to the Companion button" aria-label="Expand Meet Companion on day one"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Expand</button>
+              </figcaption>
+              <div class="shot__frame" tabindex="0" role="region" aria-label="Meet Companion on day one">
+                <img src="assets/scaler-ai-lms-companion-pm-intro.webp" width="2400" height="1197" alt="The home page on the first day, with a Meet your Companion tip next to the Companion button" loading="lazy">
+                <span class="shot__hint" aria-hidden="true">Scroll for the full page ↓</span>
+              </div>
+            </figure>
+            <figure class="shot">
+              <figcaption class="shot__head">
+                <div><span class="shot__num">02</span><h4>Ask from the home page</h4><p>The Companion panel opens beside the plan. Suggested questions cover the next four weeks, the onboarding process and mentors, so the learner does not start from a blank box.</p></div>
+                <button class="shot__expand" type="button" data-zoom="assets/scaler-ai-lms-companion-pm-panel.webp" data-alt="The home page with the Companion panel open beside To-Dos for Today, showing four suggested questions" aria-label="Expand Ask from the home page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Expand</button>
+              </figcaption>
+              <div class="shot__frame" tabindex="0" role="region" aria-label="Ask from the home page">
+                <img src="assets/scaler-ai-lms-companion-pm-panel.webp" width="2400" height="1187" alt="The home page with the Companion panel open beside To-Dos for Today, showing four suggested questions" loading="lazy">
+                <span class="shot__hint" aria-hidden="true">Scroll for the full page ↓</span>
+              </div>
+            </figure>
+            </div>
+          </div>
+
+          <div class="cmp-stage">
+            <p class="cmp-stage__label">Prepare and attend · Inside Class <span>· owned by Kishan</span></p>
+            <div class="cmp-pair">
+              <figure class="cmp-card">
+                <button class="cmp-card__media" type="button" data-zoom="assets/scaler-ai-lms-companion-ic-preread.webp" data-alt="A pre-read check question answered wrongly, with the reason shown and an Ask Companion button below it" aria-label="Expand After a wrong pre-read answer"><img src="assets/scaler-ai-lms-companion-ic-preread.webp" width="1232" height="868" alt="A pre-read check question answered wrongly, with the reason shown and an Ask Companion button below it" loading="lazy"></button>
+                <figcaption><span class="shot__num">03</span><h4>After a wrong pre-read answer</h4><p>The pre-read shows why the answer is wrong. Ask Companion sits right under the reason.</p></figcaption>
+              </figure>
+              <figure class="cmp-card">
+                <button class="cmp-card__media" type="button" data-zoom="assets/scaler-ai-lms-companion-ic-wrong.webp" data-alt="A wrong-answer submission showing 1 of 3 tests passed, with Need help debugging, Ask Companion and Try again" aria-label="Expand After a failed assignment"><img src="assets/scaler-ai-lms-companion-ic-wrong.webp" width="1392" height="1244" alt="A wrong-answer submission showing 1 of 3 tests passed, with Need help debugging, Ask Companion and Try again" loading="lazy"></button>
+                <figcaption><span class="shot__num">04</span><h4>After a failed assignment</h4><p>The submission shows what went wrong. Ask Companion sits next to Try again.</p></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="cmp-stage">
+            <p class="cmp-stage__label">Practise and get help · Problem Solving <span>· owned by me</span></p>
+            <div class="shots shots--cmp">
+            <figure class="shot">
+              <figcaption class="shot__head">
+                <div><span class="shot__num">05</span><h4>A nudge when the learner is stuck</h4><p>Companion offers a hint before the learner has to ask for one.</p></div>
+                <button class="shot__expand" type="button" data-zoom="assets/scaler-ai-lms-companion-ps-nudge.webp" data-alt="The coding workspace in dark mode, with a Companion message: Hello Kishan, feeling stuck? I can give you a hint" aria-label="Expand A nudge when the learner is stuck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Expand</button>
+              </figcaption>
+              <div class="shot__frame" tabindex="0" role="region" aria-label="A nudge when the learner is stuck">
+                <img src="assets/scaler-ai-lms-companion-ps-nudge.webp" width="2400" height="1200" alt="The coding workspace in dark mode, with a Companion message: Hello Kishan, feeling stuck? I can give you a hint" loading="lazy">
+                <span class="shot__hint" aria-hidden="true">Scroll for the full page ↓</span>
+              </div>
+            </figure>
+            <figure class="shot">
+              <figcaption class="shot__head">
+                <div><span class="shot__num">06</span><h4>Companion before the answer</h4><p>Before the full solution opens, Companion suggests working through it together. Revealing the solution costs 100 points, and the cost is shown on the button.</p></div>
+                <button class="shot__expand" type="button" data-zoom="assets/scaler-ai-lms-companion-ps-try-first.webp" data-alt="The solution tab locked behind a Try it with Companion first card, with Discuss it with Companion and Reveal Solution minus 100" aria-label="Expand Companion before the answer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Expand</button>
+              </figcaption>
+              <div class="shot__frame" tabindex="0" role="region" aria-label="Companion before the answer">
+                <img src="assets/scaler-ai-lms-companion-ps-try-first.webp" width="2400" height="1200" alt="The solution tab locked behind a Try it with Companion first card, with Discuss it with Companion and Reveal Solution minus 100" loading="lazy">
+                <span class="shot__hint" aria-hidden="true">Scroll for the full page ↓</span>
+              </div>
+            </figure>
+            <figure class="shot">
+              <figcaption class="shot__head">
+                <div><span class="shot__num">07</span><h4>Handing over to a TA</h4><p>When the learner asks a teaching assistant, the request shows its status. While they wait, Companion can draft a question for the help channel, for the learner to check and send.</p></div>
+                <button class="shot__expand" type="button" data-zoom="assets/scaler-ai-lms-companion-ps-ta-draft.webp" data-alt="A teaching assistant help panel showing the request status, with a Post to help option where Companion drafts the question" aria-label="Expand Handing over to a TA"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Expand</button>
+              </figcaption>
+              <div class="shot__frame" tabindex="0" role="region" aria-label="Handing over to a TA">
+                <img src="assets/scaler-ai-lms-companion-ps-ta-draft.webp" width="2400" height="1200" alt="A teaching assistant help panel showing the request status, with a Post to help option where Companion drafts the question" loading="lazy">
+                <span class="shot__hint" aria-hidden="true">Scroll for the full page ↓</span>
+              </div>
+            </figure>
+            </div>
+          </div>
+          <p class="body-p">Decision 8 shows more of Companion inside the coding workspace: spotting a repeated error, recalling an earlier chat and recapping where the learner stopped.</p>
+
+          <h2 class="h2 beyond-title">Work that went beyond <br>the brief</h2>
+          <p class="body-p beyond-intro">The brief was a home page and two connected parts. These four pieces were not in it.</p>
+
+          <h3 class="sub" style="margin-top:3.5rem">11. A map of the whole program became Classroom View</h3>
           <ul class="solution">
-            <li><p class="solution__label">What I did</p><p>Compressing a full program into one week's plan needed a map of the whole program first. I built a model covering onboarding, eight learning modules and career preparation across 14 visible states.</p></li>
-            <li><p class="solution__label">Why it mattered</p><p>It made the compression decidable, then shipped as Classroom View: the whole curriculum, one toggle away from the Weekly Plan. The plan can stay short because nothing beyond the week is hidden.</p></li>
+            <li><p class="solution__label">What I did</p><p>To fit a whole program into one week, I first needed a map of all of it. I built one covering onboarding, eight learning modules and career preparation, with 14 states a learner can be in.</p></li>
+            <li><p class="solution__label">Why it mattered</p><p>The map showed what could safely leave the home page. It then shipped as Classroom View: the whole program, one click away from the weekly plan.</p></li>
           </ul>
           <figure class="feature ba-figure ba-figure--curriculum">
             <div class="ba__controls">
@@ -1747,10 +1990,10 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">Classroom View at full length. Eight modules end to end, with a skill test and mock interview closing every module. Scroll inside the frame.</figcaption>
           </figure>
 
-          <h3 class="sub">12. Operational onboarding moved into the plan</h3>
+          <h3 class="sub">12. Onboarding tasks moved into the plan</h3>
           <ul class="solution">
-            <li><p class="solution__label">What I did</p><p>The brief covered learning activities. The manager call, batch allocation, mentor selection and Meet n Greet sat in a separate Actions Pending list. I gave them the same task-card structure.</p></li>
-            <li><p class="solution__label">Why it mattered</p><p>A learner's first week now reads as one plan instead of two competing lists.</p></li>
+            <li><p class="solution__label">What I did</p><p>The brief covered learning only. Onboarding tasks like the manager call, batch selection, mentor selection and Meet n Greet sat in a separate Actions Pending list. I gave them the same card as every other task.</p></li>
+            <li><p class="solution__label">Why it mattered</p><p>A learner's first week is now one plan, not two lists.</p></li>
           </ul>
           <figure class="feature">
             <button class="feature__frame feature__frame--copper" type="button" data-zoom="assets/scaler-ai-lms-home-onboarding.webp" aria-label="Expand: The first-week plan: a call from the onboarding manager and batch selection as task cards under To-Dos for Today">
@@ -1760,10 +2003,10 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             <figcaption class="caption">The first week as one plan. The onboarding manager's call and batch selection take the same card shape as a class.</figcaption>
           </figure>
 
-          <h3 class="sub">13. Every state made switchable before review</h3>
+          <h3 class="sub">13. Every state could be tested before review</h3>
           <ul class="solution">
-            <li><p class="solution__label">What I did</p><p>All 16 personas and every empty, locked and error state were switchable in the prototype.</p></li>
-            <li><p class="solution__label">Why it mattered</p><p>Edge cases reached design review while they were still cheap to change, instead of surfacing during build as engineering questions.</p></li>
+            <li><p class="solution__label">What I did</p><p>In the prototype, reviewers could switch between all 16 learner types (personas) and every empty, locked and error state.</p></li>
+            <li><p class="solution__label">Why it mattered</p><p>Edge cases came up in design review, when they were cheap to fix, and not later as questions from engineering.</p></li>
           </ul>
           <div class="shots shots--principles shots--pm-states">
             <p class="shots__lead">Four of the edge cases resolved in prototype review.</p>
@@ -1809,10 +2052,10 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
             </figure>
           </div>
 
-          <h3 class="sub">14. The prototype shipped as a handoff artefact</h3>
+          <h3 class="sub">14. The prototype went to engineering with the designs</h3>
           <ul class="solution">
-            <li><p class="solution__label">What I did</p><p>I mapped interaction logic, learner states and edge cases in a working browser prototype built with Claude and Claude Code. Stakeholders approved direction from something they could click, and I translated the approved flows into production screens on Syntax by Scaler.</p></li>
-            <li><p class="solution__label">What changed</p><p>Engineering normally receives a Figma specification. I shipped the approved HTML prototype alongside it, so interaction and state change did not have to be reconstructed from static screens during build.</p></li>
+            <li><p class="solution__label">What I did</p><p>I built a working browser prototype with Claude and Claude Code, covering how screens behave, learner states and edge cases. Stakeholders approved something they could click. I then turned the approved flows into final screens in Syntax, Scaler's design system.</p></li>
+            <li><p class="solution__label">What changed</p><p>Engineering usually gets only Figma files. This time they also got the approved prototype, so they did not have to guess how screens change from static images.</p></li>
           </ul>
           <figure class="feature">
             <div class="artefacts">
@@ -1823,33 +2066,56 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
           </figure>
         </section>
 
+        <!-- Validation -->
+        <section class="chapter" id="validation" data-section="validation" aria-labelledby="validationTitle">
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>08</b> / 09 ]</span><span class="band-name">Testing</span></div>
+          <h2 class="h2" id="validationTitle">How we tested it</h2>
+          <ol class="steps">
+            <li class="step">
+              <p class="step__num">Test 01</p>
+              <h3 class="step__title">Prototype sessions with learners</h3>
+              <p>Before the final Figma designs, I tested working HTML prototypes with learners. They could click through the real flows, so I could watch how they used them.</p>
+            </li>
+            <li class="step">
+              <p class="step__num">Test 02</p>
+              <h3 class="step__title">Every state in review</h3>
+              <p>The prototype could switch between 16 learner types and every empty, locked and error state. Stakeholders reviewed the edge cases before anything was built (decision 13).</p>
+            </li>
+            <li class="step">
+              <p class="step__num">Test 03</p>
+              <h3 class="step__title">An optional launch</h3>
+              <p>The new LMS launched as optional, with a Switch to old view button on every screen. Every learner who used it chose to.</p>
+            </li>
+          </ol>
+        </section>
+
         <!-- Impact -->
         <section id="impact" data-section="impact" aria-labelledby="impactTitle">
-          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>06</b> / 06 ]</span><span class="band-name">Impact</span></div>
-          <h2 class="h2" id="impactTitle">Impact after release</h2>
-          <p class="body-p">The redesign shipped in the order learners meet it: Path-maker first, then Inside Class, then Problem Solving. It was opt-in, with Switch to old view on every screen, and launched in the week of 15 July 2026. Usage figures run from launch to 4 October 2026. Adoption figures are from the first launch cohort.</p>
+          <div class="band" aria-hidden="true"><span class="band-tick"></span><span class="band-code">[ <b>09</b> / 09 ]</span><span class="band-name">Impact</span></div>
+          <h2 class="h2" id="impactTitle">Impact and where it stands</h2>
+          <p class="body-p">We released one part at a time: Path-maker first, then Inside Class, then Problem Solving. The new LMS was optional, with a Switch to old view button on every screen. It launched in the week of 15 July 2026. Usage numbers cover launch to 4 October 2026. Adoption numbers are from the first group of learners.</p>
           <div class="impact">
             <div class="impact__group">
-              <p class="impact__label">Sustained use · launch to 4 Oct 2026</p>
+              <p class="impact__label">Weekly use · launch to 4 Oct 2026</p>
               <div class="impact__metrics">
-                <div class="impact__metric"><strong>711</strong><p>Learners a week on the new home on average, 11 weeks running</p></div>
-                <div class="impact__metric"><strong>628-792</strong><p>Lowest and highest week since launch. No week fell below 600</p></div>
-                <div class="impact__metric"><strong>121</strong><p>Learners a day on the new home, last 30 days</p></div>
+                <div class="impact__metric"><strong>711</strong><p>Learners a week on the new home page on average, for 11 weeks in a row.</p></div>
+                <div class="impact__metric"><strong>628-792</strong><p>The lowest and highest weeks since launch. No week dropped below 600</p></div>
+                <div class="impact__metric"><strong>121</strong><p>Learners a day on the new home page, over the last 30 days</p></div>
               </div>
             </div>
             <div class="impact__group">
-              <p class="impact__label">Adoption · first launch cohort</p>
+              <p class="impact__label">Adoption · first group of learners</p>
               <div class="impact__metrics">
                 <div class="impact__metric"><strong>59.3%</strong><p>134 of 226 paid learners switched the new LMS on at least once</p></div>
-                <div class="impact__metric"><strong class="sm">Opt-in</strong><p>Switch to old view stayed on every screen, so every one of them chose the new LMS</p></div>
+                <div class="impact__metric"><strong class="sm">Opt-in</strong><p>Switch to old view was on every screen, so every one of them chose the new LMS</p></div>
               </div>
             </div>
             <div class="impact__group">
-              <p class="impact__label">Discovery · from the home, within seven days, last 30 days</p>
+              <p class="impact__label">From the home page to learning · within 7 days, last 30 days</p>
               <div class="impact__metrics">
-                <div class="impact__metric"><strong>28.6%</strong><p>Reached Core Curriculum classes</p></div>
-                <div class="impact__metric"><strong>16.3%</strong><p>Reached All Problems</p></div>
-                <div class="impact__metric"><strong class="sm">Steady</strong><p>Both held in a narrow band week to week since launch</p></div>
+                <div class="impact__metric"><strong>28.6%</strong><p>Went on to a core class.</p></div>
+                <div class="impact__metric"><strong>16.3%</strong><p>Went on to the problem list</p></div>
+                <div class="impact__metric"><strong class="sm">Steady</strong><p>Both stayed about the same every week since launch</p></div>
               </div>
             </div>
             <div class="impact__group">
@@ -1862,12 +2128,17 @@ I owned Path-maker and the problem-solving workspace, covering interaction, flow
               </div>
             </div>
           </div>
-          <p class="impact-note">Usage and discovery figures are from Mixpanel. Cohort figures are from the launch cohort report.</p>
+          <p class="impact-note">Usage numbers are from Mixpanel. Adoption numbers are from the launch group report.</p>
+          <div class="goal" style="margin-top:56px">
+            <p class="goal__label">What I want to measure next</p>
+            <p>Whether learners on the new LMS keep studying week after week. How often learners open the full solution, before and after the change. How many stuck learners solve the problem with Companion before they need a TA.</p>
+          </div>
 
           <h2 class="h2" style="margin-top:6rem">What I would do <br>differently next time</h2>
           <ul class="reflection">
-            <li><strong>Agree a retention measure before launch.</strong> With a retention measure defined up front, the first cohort could have shown whether a clearer week kept learners studying, which is the question the redesign was built around.</li>
-            <li><strong>Match the medium to the decision stage, from day one.</strong> HTML for validating behaviour quickly, Figma for the precision handoff needs. Static screens get approved on how they look. Prototypes get approved on how they behave, and behaviour is what ships.</li>
+            <li><strong>Agree on a retention measure before launch.</strong> If we had, the first group of learners could have shown whether a clearer week kept them studying. That is the main question the redesign was built to answer.</li>
+            <li><strong>Keep the research visible from day one.</strong> I ran the sessions, but I did not keep the questions and findings in one place I could show later. Next time I will keep a short research sheet that links each finding to the decision it led to.</li>
+            <li><strong>Pick the right tool for each stage.</strong> HTML prototypes to test how things behave, quickly. Figma for the exact details engineering needs. Static screens get approved on how they look. Prototypes get approved on how they work, and how it works is what ships.</li>
           </ul>
         </section>
       </article>
